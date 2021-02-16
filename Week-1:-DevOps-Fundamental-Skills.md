@@ -40,9 +40,10 @@ Continuous Delivery: Allows you to automatically deploy code daily, weekly, hour
 Continuous Deployment: Auto-Deploy each time you commit code
 
 Three DevOps related books were suggested. I have already read The Phoenix Project so need to read the other two.
-- [x] The Phoenix Project
-- [ ] The DevOps Handbook
-- [ ] Accelerate
+
+* [x] The Phoenix Project
+* [ ] The DevOps Handbook
+* [ ] Accelerate
 
 Mike Pfeiffer presented some extremely important non-technical points that are essential in succeeding in a high performing team:
 
