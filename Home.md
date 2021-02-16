@@ -16,4 +16,3 @@ Each week's progress will be documented in its own dedicated page below:
 * [Week 8: Containerization and Kubernetes](./Week-8:-Containerization-and-Kubernetes)
 * [Week 9: Monitoring and Logging](./Week-9:-Monitoring-and-Logging)
 * [Week 10: Where To Go From Here (Career-Prep)](./Week-10:-Where-To-Go-From-Here-(Career-Prep))
-

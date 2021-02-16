@@ -29,7 +29,7 @@ Version/Source Control:
 Distributed Version control:
 
 * GitHub
-	
+
 CI/CD:
 
 * Build, test, and create an artifact out of the code to be used in deployment
@@ -81,7 +81,7 @@ This is my first-time using AWS - setup a new account.
 ### Project 4: Setting up projects in GitHub
 
 New GitHub project is setup and tracking tasks for the bootcamp:
-[CloudSkills Cloud Native DevOps Bootcamp Project](https://github.com/users/wayneforrester/projects/1)
+[CloudSkills Cloud Native DevOps Bootcamp Project](https://github.com/makaron-vm/devops-bootcamp/projects/1)
 
 ### Project 5: Setting up your first GitHub Action
 
