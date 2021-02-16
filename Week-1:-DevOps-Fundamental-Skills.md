@@ -60,7 +60,7 @@ Mike Pfeiffer presented some extremely important non-technical points that are e
 * Be a high performing team player!
 
 CloudSkills Guiding Principles and Winning Patterns to master:
-![Guiding Principles](https://github.com/makaron-vm/cloudskills-cloudnative-devops-bootcamp/blob/main/docs/images/guiding-principles.png)
+![Guiding Principles](https://github.com/makaron-vm/devops-bootcamp/blob/main/guiding-principles.png)
 
 ## Labs
 
