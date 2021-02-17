@@ -41,9 +41,9 @@ Continuous Deployment: Auto-Deploy each time you commit code
 
 Three DevOps related books were suggested. I have already read The Phoenix Project so need to read the other two.
 
-* [x] [The Phoenix Project](https://helion.pl/ksiazki/devops-swiatowej-klasy-zwinnosc-niezawodnosc-i-bezpieczenstwo-w-twojej-organizacji-gene-kim-patrick-debois-john-willis-jez-humble,devops.htm#format/e)
-* [ ] The DevOps Handbook
-* [ ] Accelerate
+* [x] The Phoenix Project
+* [ ] [The DevOps Handbook](https://helion.pl/ksiazki/devops-swiatowej-klasy-zwinnosc-niezawodnosc-i-bezpieczenstwo-w-twojej-organizacji-gene-kim-patrick-debois-john-willis-jez-humble,devops.htm#format/e)
+* [ ] [Accelerate](https://helion.pl/ksiazki/przyspieszenie-lean-i-devops-w-rozwoju-firm-technologicznych-nicole-forsgren-phd-jez-humble-gene-kim,przyld.htm#format/d)
 
 Mike Pfeiffer presented some extremely important non-technical points that are essential in succeeding in a high performing team:
 
